@@ -63,9 +63,9 @@ _Selected projects will be added here soon._
 
 <!--STATS:START-->
 - 📦 **Public Repositories:** 5
-- 🔥 **Commits (Last 365 Days):** 11  <sub>2025-11-29 → 2026-11-29</sub>
+- 🔥 **Commits (Last 365 Days):** 11  <sub>2025-11-30 → 2026-11-30</sub>
 
-<sub>Public repositories only · updated daily by GitHub Actions · last run: 2026-11-29 (UTC)</sub>
+<sub>Public repositories only · updated daily by GitHub Actions · last run: 2026-11-30 (UTC)</sub>
 <!--STATS:END-->
 
 <p align="center">
